@@ -31,7 +31,7 @@ Groupe3-Sujet11/
 - [x] Business framing and dataset selection
 - [x] Data preparation and exploratory analysis
 - [x] Anomaly detection model
-- [ ] Python pipeline organization and automated tests
+- [x] Python pipeline organization and automated tests
 - [ ] Power BI dashboard
 - [ ] Integration and final validation
 
@@ -57,6 +57,18 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Run the anomaly detection pipeline:
+
+```bash
+python -m src.pipeline --input data/transactions.csv --output outputs
+```
+
+Run the automated test suite:
+
+```bash
+pytest -v
 ```
 
 ## Team
